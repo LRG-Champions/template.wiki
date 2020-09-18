@@ -15,17 +15,4 @@ App x has the following components:
 
 ## Troubleshooting ##
 
-**General issues**
-
-See [Troubleshooting](https://github.com/LRG-Champions/template/wiki/Troubleshooting)
-
-
-
-## **Wiki Table of Contents** ##
-[Home](https://github.com/LRG-Champions/template/wiki)
-
-[Solution Overview](https://github.com/LRG-Champions/template/wiki/Solution-Overview)
-
-[Deploying App X ](https://github.com/LRG-Champions/template/wiki/Deployment-Guide)
-
-[Troubleshooting](https://github.com/LRG-Champions/template/wiki/Troubleshooting)
+Please See [Troubleshooting](https://github.com/LRG-Champions/template/wiki/Troubleshooting)

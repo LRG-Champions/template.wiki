@@ -20,7 +20,7 @@ When you're ready to try out App X, or to use it in your own organization, follo
 
 [Solution Overview](https://github.com/LRG-Champions/template/wiki/Solution-Overview)
 
-[Deploying App X ](https://github.com/LRG-Champions/template/wiki/Deployment-Guide)
+[Deployment Guide](https://github.com/LRG-Champions/template/wiki/Deployment-Guide)
 
 [Troubleshooting](https://github.com/LRG-Champions/template/wiki/Troubleshooting)
 
